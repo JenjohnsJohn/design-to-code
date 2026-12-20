@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design token preview and CSS export</title>
+<style>
+*{box-sizing:border-box}
+body{margin:6vh auto;padding:0 6%;max-width:1080px;font:18px/1.6 system-ui;color:#172e35;background:#f8f6f1}
+button,input,select{padding:.75em 1em;font:inherit;border:1px solid #678;border-radius:.5em}
+button{color:white;background:#174e43;cursor:pointer}
+:focus-visible{outline:3px solid #ac440a;outline-offset:4px}
+pre{white-space:pre-wrap}</style></head>
+<body><main><h1>Button tokens</h1><label for="radius">Corner radius</label>
+<input type="range" id="radius" min="0" max="32" value="12"><p><button id="sample">Reserve a table</button></p><pre id="css"></pre></main>
+<script src="demo.js"></script></body></html>
